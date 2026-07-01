@@ -158,7 +158,7 @@ spec:
           value: $(params.caCertPath)
     - name: collect-tpa-params
       image:
-        quay.io/konflux-ci/release-service-utils@sha256:5546fa78d3c88d7b6a2e8cff8902f7757f00541d0bbaf113b9f293133894afa3
+        quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:d9c9e2a9a253df26c9c3a11c9de2184ef5b3d96181e4741f3d510dde2365614f
       computeResources:
         limits:
           memory: 128Mi
